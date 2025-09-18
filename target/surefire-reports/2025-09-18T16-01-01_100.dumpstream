@@ -1,0 +1,4 @@
+# Created at 2025-09-18T16:01:01.461
+Boot Manifest-JAR contains absolute paths in classpath 'D:\helidon\helidon-ds\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+
